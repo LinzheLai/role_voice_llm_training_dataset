@@ -1,0 +1,16 @@
+yt-dlp>=2024.8.6
+librosa>=0.10.2
+soundfile>=0.12.1
+numpy>=1.24.0
+srt>=3.5.3
+pysrt>=1.1.2
+tqdm>=4.66.0
+PyYAML>=6.0.1
+pandas>=2.0.0
+torch>=2.0.0
+torchaudio>=2.0.0
+pyannote.audio>=3.1.0
+
+# Optional: install one of these if you need automatic transcription.
+# openai-whisper>=20231117
+# faster-whisper>=1.0.0

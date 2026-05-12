@@ -1,0 +1,1035 @@
+[
+  {
+    "movie": "Green Book",
+    "scene_id": "scene_001",
+    "dialogue_id": "dlg_001",
+    "messages": [
+      {
+        "speaker": "TONY",
+        "text": "Your mother's ass... piece of shit.",
+        "start": 5075.11,
+        "end": 5079.61
+      },
+      {
+        "speaker": "TONY",
+        "text": "Hell's this guy doing?",
+        "start": 5087.24,
+        "end": 5089.62
+      },
+      {
+        "speaker": "TONY",
+        "text": "Son of a bitch.",
+        "start": 5092.25,
+        "end": 5094.88
+      },
+      {
+        "speaker": "POLICE_A",
+        "text": "License and papers?",
+        "start": 5106.75,
+        "end": 5109.27
+      },
+      {
+        "speaker": "POLICE_A",
+        "text": "Am I glad to see you.",
+        "start": 5109.6,
+        "end": 5111.74
+      },
+      {
+        "speaker": "TONY",
+        "text": "We had a turn off from main road... and uh, now we're lost.",
+        "start": 5111.77,
+        "end": 5116.65
+      },
+      {
+        "speaker": "POLICE_A",
+        "text": "Step out of the car.",
+        "start": 5118.19,
+        "end": 5120.317
+      },
+      {
+        "speaker": "TONY",
+        "text": "What I do?",
+        "start": 5120.317,
+        "end": 5121.38
+      },
+      {
+        "speaker": "POLICE_A",
+        "text": "Out of the car.",
+        "start": 5121.41,
+        "end": 5123.57
+      },
+      {
+        "speaker": "POLICE_A",
+        "text": "Why you on this road?",
+        "start": 5134.7,
+        "end": 5137.05
+      },
+      {
+        "speaker": "TONY",
+        "text": "I told you, we had to make a detour and we got lost.",
+        "start": 5137.07,
+        "end": 5141.8
+      },
+      {
+        "speaker": "POLICE_A",
+        "text": "And why you driving him?",
+        "start": 5145.74,
+        "end": 5148.34
+      },
+      {
+        "speaker": "TONY",
+        "text": "He's my boss.",
+        "start": 5148.36,
+        "end": 5150.54
+      },
+      {
+        "speaker": "POLICE_A",
+        "text": "He can't be out here at night. This is a sundown town.",
+        "start": 5156.0,
+        "end": 5160.36
+      },
+      {
+        "speaker": "TONY",
+        "text": "What's that?",
+        "start": 5160.38,
+        "end": 5162.1
+      },
+      {
+        "speaker": "POLICE_A",
+        "text": "Get him out of the car. Check his I.D.",
+        "start": 5163.0,
+        "end": 5166.442
+      },
+      {
+        "speaker": "TONY",
+        "text": "Come on, it's pouring rain.",
+        "start": 5166.442,
+        "end": 5169.25
+      },
+      {
+        "speaker": "POLICE_B",
+        "text": "sir I can just get it right here through the window.",
+        "start": 5169.28,
+        "end": 5171.69
+      },
+      {
+        "speaker": "POLICE_A",
+        "text": "Get him out of the car!",
+        "start": 5171.71,
+        "end": 5173.06
+      },
+      {
+        "speaker": "POLICE_B",
+        "text": "Come on.",
+        "start": 5173.08,
+        "end": 5173.872
+      },
+      {
+        "speaker": "POLICE_B",
+        "text": "Get out now! Get out!",
+        "start": 5173.872,
+        "end": 5175.95
+      },
+      {
+        "speaker": "POLICE_B",
+        "text": "You got ID?",
+        "start": 5176.54,
+        "end": 5178.7
+      },
+      {
+        "speaker": "POLICE_A",
+        "text": "How you say this last name?",
+        "start": 5180.67,
+        "end": 5183.3
+      },
+      {
+        "speaker": "TONY",
+        "text": "Vallelonga.",
+        "start": 5183.32,
+        "end": 5185.63
+      },
+      {
+        "speaker": "POLICE_A",
+        "text": "'Hell kind of name is that?",
+        "start": 5185.88,
+        "end": 5188.09
+      },
+      {
+        "speaker": "TONY",
+        "text": "It's Italian.",
+        "start": 5188.12,
+        "end": 5189.79
+      },
+      {
+        "speaker": "POLICE_A",
+        "text": "Oh, now I see. That's why you driving him around.",
+        "start": 5189.81,
+        "end": 5195.05
+      },
+      {
+        "speaker": "POLICE_A",
+        "text": "You half a nigger yourself.",
+        "start": 5196.58,
+        "end": 5198.81
+      },
+      {
+        "speaker": "POLICE_B",
+        "text": "Hands in the air, now, now!",
+        "start": 5200.02,
+        "end": 5203.85
+      },
+      {
+        "speaker": "DOC",
+        "text": "Excuse me.",
+        "start": 5206.39,
+        "end": 5208.09
+      },
+      {
+        "speaker": "DOC",
+        "text": "Excuse me, sirs.",
+        "start": 5211.74,
+        "end": 5213.69
+      },
+      {
+        "speaker": "DOC",
+        "text": "I understand why my associate is being held,",
+        "start": 5215.99,
+        "end": 5218.52
+      },
+      {
+        "speaker": "DOC",
+        "text": "but what exactly am I being charged with?",
+        "start": 5218.54,
+        "end": 5221.11
+      },
+      {
+        "speaker": "DOC",
+        "text": "You seem like reasonable men.",
+        "start": 5224.55,
+        "end": 5227.05
+      },
+      {
+        "speaker": "DOC",
+        "text": "Perhaps you could let me out so that we could discuss the situation further?",
+        "start": 5227.38,
+        "end": 5230.97
+      },
+      {
+        "speaker": "POLICE_A",
+        "text": "Just put the apple butter away, boy. You ain't goin' nowhere no time soon.",
+        "start": 5230.99,
+        "end": 5235.83
+      },
+      {
+        "speaker": "DOC",
+        "text": "You cannot hold me without cause!",
+        "start": 5236.65,
+        "end": 5239.356
+      },
+      {
+        "speaker": "POLICE_A",
+        "text": "Well I got cause.",
+        "start": 5239.356,
+        "end": 5240.75
+      },
+      {
+        "speaker": "POLICE_A",
+        "text": "'Cause you let the sun set on your black ass!",
+        "start": 5240.79,
+        "end": 5244.15
+      },
+      {
+        "speaker": "DOC",
+        "text": "I want to speak to my lawyer, I want my call!",
+        "start": 5245.14,
+        "end": 5249.7
+      },
+      {
+        "speaker": "DOC",
+        "text": "This is a flagrant violation of my rights!",
+        "start": 5249.72,
+        "end": 5252.85
+      },
+      {
+        "speaker": "POLICE_B",
+        "text": "You know...",
+        "start": 5253.13,
+        "end": 5254.9
+      },
+      {
+        "speaker": "POLICE_B",
+        "text": "He does have... rights.",
+        "start": 5256.19,
+        "end": 5260.91
+      },
+      {
+        "speaker": "POLICE_C",
+        "text": "Give the negro his goddamn phone call. You happy?",
+        "start": 5265.24,
+        "end": 5269.76
+      },
+      {
+        "speaker": "POLICE_A",
+        "text": "You know a lawyer? Call him.",
+        "start": 5274.17,
+        "end": 5277.98
+      },
+      {
+        "speaker": "DOC",
+        "text": "As my mother always said, What kind of brand new fool are you?!",
+        "start": 5294.91,
+        "end": 5298.6
+      },
+      {
+        "speaker": "DOC",
+        "text": "Look at them over there.",
+        "start": 5299.15,
+        "end": 5301.02
+      },
+      {
+        "speaker": "DOC",
+        "text": "Take a good look at the officer you hit. Look at him.",
+        "start": 5301.04,
+        "end": 5304.56
+      },
+      {
+        "speaker": "DOC",
+        "text": "He's over there having a grand old time, chatting up his pals",
+        "start": 5304.58,
+        "end": 5308.39
+      },
+      {
+        "speaker": "DOC",
+        "text": "enjoying a nice cup of coffee. And where are you?",
+        "start": 5308.48,
+        "end": 5312.0
+      },
+      {
+        "speaker": "DOC",
+        "text": "In here, with me, who did nothing.",
+        "start": 5312.03,
+        "end": 5315.81
+      },
+      {
+        "speaker": "DOC",
+        "text": "Yet I'm the one who's pays the price.",
+        "start": 5315.98,
+        "end": 5317.83
+      },
+      {
+        "speaker": "DOC",
+        "text": "I'm the one who's gonna miss the Birmingham show.",
+        "start": 5317.86,
+        "end": 5320.51
+      },
+      {
+        "speaker": "TONY",
+        "text": "Hey, I'm losing a lot of money, too, if you don't play Birmingham.",
+        "start": 5320.54,
+        "end": 5323.9
+      },
+      {
+        "speaker": "DOC",
+        "text": "So that little temper tantrum... was it worth it?",
+        "start": 5323.92,
+        "end": 5327.78
+      },
+      {
+        "speaker": "DOC",
+        "text": "You`ll never win with violence, Tony, you only win when you",
+        "start": 5330.68,
+        "end": 5334.3
+      },
+      {
+        "speaker": "DOC",
+        "text": "maintain your dignity. Dignity always prevails.",
+        "start": 5334.32,
+        "end": 5337.86
+      },
+      {
+        "speaker": "DOC",
+        "text": "And tonight, because of you, we did not.",
+        "start": 5338.47,
+        "end": 5342.32
+      },
+      {
+        "speaker": "TONY",
+        "text": "I wouldn't touch that mattress Doc.",
+        "start": 5347.2,
+        "end": 5350.0
+      },
+      {
+        "speaker": "POLICE_B",
+        "text": "No sir.",
+        "start": 5354.55,
+        "end": 5356.06
+      },
+      {
+        "speaker": "POLICE_B",
+        "text": "No. No I'm not sir.",
+        "start": 5356.29,
+        "end": 5359.24
+      },
+      {
+        "speaker": "POLICE_B",
+        "text": "Yes, sir, he's right here, yes sir.",
+        "start": 5359.36,
+        "end": 5362.03
+      },
+      {
+        "speaker": "POLICE_B",
+        "text": "Yes sir.",
+        "start": 5362.38,
+        "end": 5363.68
+      },
+      {
+        "speaker": "POLICE_C",
+        "text": "Give me.",
+        "start": 5363.68,
+        "end": 5364.98
+      },
+      {
+        "speaker": "POLICE_C",
+        "text": "Chief Pratt... who's this? Bull-oney.",
+        "start": 5365.08,
+        "end": 5368.6
+      },
+      {
+        "speaker": "POLICE_C",
+        "text": "Yes sir.",
+        "start": 5371.06,
+        "end": 5372.56
+      },
+      {
+        "speaker": "POLICE_C",
+        "text": "I can hear it now, Governor.",
+        "start": 5372.59,
+        "end": 5375.05
+      },
+      {
+        "speaker": "POLICE_D",
+        "text": "No sir, I'm sorry. But, of course I recognize your voice.",
+        "start": 5379.29,
+        "end": 5382.55
+      },
+      {
+        "speaker": "POLICE_C",
+        "text": "Sir...",
+        "start": 5385.72,
+        "end": 5387.6
+      },
+      {
+        "speaker": "POLICE_C",
+        "text": "You saying the boy we got locked up called who?",
+        "start": 5388.17,
+        "end": 5392.15
+      },
+      {
+        "speaker": "POLICE_C",
+        "text": "Oh, and he called you?",
+        "start": 5394.67,
+        "end": 5397.59
+      },
+      {
+        "speaker": "POLICE_C",
+        "text": "No sir, but an officer was assaulted in the line of...",
+        "start": 5397.87,
+        "end": 5401.35
+      },
+      {
+        "speaker": "POLICE_C",
+        "text": "No, no, I don't want no National Guard coming down here, neither, sir.",
+        "start": 5404.76,
+        "end": 5409.25
+      },
+      {
+        "speaker": "POLICE_C",
+        "text": "Yes, Governor, immediately.",
+        "start": 5410.36,
+        "end": 5412.86
+      },
+      {
+        "speaker": "POLICE_C",
+        "text": "Good night to you and the missus.",
+        "start": 5413.12,
+        "end": 5415.94
+      },
+      {
+        "speaker": "POLICE_C",
+        "text": "Get them out.",
+        "start": 5419.56,
+        "end": 5420.983
+      },
+      {
+        "speaker": "POLICE_B",
+        "text": "What?!",
+        "start": 5420.983,
+        "end": 5421.64
+      },
+      {
+        "speaker": "POLICE_C",
+        "text": "Cut 'em goddamn loose.",
+        "start": 5421.82,
+        "end": 5423.56
+      },
+      {
+        "speaker": "POLICE_B",
+        "text": "That dago-wop hit me!",
+        "start": 5423.56,
+        "end": 5425.22
+      },
+      {
+        "speaker": "POLICE_C",
+        "text": "You keep your goddamn job? Then you do what I goddamn",
+        "start": 5425.25,
+        "end": 5427.95
+      },
+      {
+        "speaker": "POLICE_C",
+        "text": "tell you to do, when I goddamn tell you to do it.",
+        "start": 5427.97,
+        "end": 5431.2
+      },
+      {
+        "speaker": "POLICE_C",
+        "text": "Now I'm telling you to get 'em the goddamn out.",
+        "start": 5431.22,
+        "end": 5433.76
+      },
+      {
+        "speaker": "TONY",
+        "text": "Who the hell did you call?",
+        "start": 5433.95,
+        "end": 5436.76
+      },
+      {
+        "speaker": "TONY",
+        "text": "Bobby Kennedy just saved our asses! Maddon... How great is that?!",
+        "start": 5438.41,
+        "end": 5444.0
+      },
+      {
+        "speaker": "DOC",
+        "text": "It's not great.",
+        "start": 5444.0,
+        "end": 5445.78
+      },
+      {
+        "speaker": "DOC",
+        "text": "It's not great at Al, it's humiliating.",
+        "start": 5445.8,
+        "end": 5448.18
+      },
+      {
+        "speaker": "TONY",
+        "text": "'The hell you talking about? We were screwed, now we ain't.",
+        "start": 5448.2,
+        "end": 5452.11
+      },
+      {
+        "speaker": "DOC",
+        "text": "And I just put the Attorney General of the United",
+        "start": 5452.31,
+        "end": 5454.95
+      },
+      {
+        "speaker": "DOC",
+        "text": "States in an incredibly awkward position.",
+        "start": 5454.97,
+        "end": 5457.254
+      },
+      {
+        "speaker": "TONY",
+        "text": "So what?",
+        "start": 5457.254,
+        "end": 5457.7
+      },
+      {
+        "speaker": "TONY",
+        "text": "That's what the guy gets paid for. What else he got to do?",
+        "start": 5457.73,
+        "end": 5460.64
+      },
+      {
+        "speaker": "DOC",
+        "text": "That man and his brother are trying to change this country,",
+        "start": 5460.72,
+        "end": 5464.56
+      },
+      {
+        "speaker": "DOC",
+        "text": "that's what else he's got to do!",
+        "start": 5464.58,
+        "end": 5466.5
+      },
+      {
+        "speaker": "DOC",
+        "text": "Now he thinks I'm some kind of...",
+        "start": 5467.56,
+        "end": 5469.87
+      },
+      {
+        "speaker": "DOC",
+        "text": "Calling from some backwoods swamp jail, asking to attenuate assault charges...",
+        "start": 5471.22,
+        "end": 5476.02
+      },
+      {
+        "speaker": "DOC",
+        "text": "who does that?",
+        "start": 5476.05,
+        "end": 5477.33
+      },
+      {
+        "speaker": "DOC",
+        "text": "Garbage, that's who.",
+        "start": 5477.48,
+        "end": 5479.82
+      },
+      {
+        "speaker": "DOC",
+        "text": "You shouldn't have hit him.",
+        "start": 5480.23,
+        "end": 5481.35
+      },
+      {
+        "speaker": "TONY",
+        "text": "I didn't like the way he was treating you, making you stand out in the rain like that.Please,",
+        "start": 5481.38,
+        "end": 5484.83
+      },
+      {
+        "speaker": "DOC",
+        "text": "you hit him because of what he called you.",
+        "start": 5484.86,
+        "end": 5488.18
+      },
+      {
+        "speaker": "DOC",
+        "text": "I've had to endure that kind of talk my entire life,",
+        "start": 5488.33,
+        "end": 5490.53
+      },
+      {
+        "speaker": "DOC",
+        "text": "you should be able to take it for at least one night.",
+        "start": 5490.56,
+        "end": 5492.28
+      },
+      {
+        "speaker": "TONY",
+        "text": "What, I can't get mad at that stuff he was saying 'cause I ain't black?",
+        "start": 5492.31,
+        "end": 5495.39
+      },
+      {
+        "speaker": "TONY",
+        "text": "Christ, I'm blacker than you.",
+        "start": 5495.41,
+        "end": 5497.269
+      },
+      {
+        "speaker": "DOC",
+        "text": "Excuse me?",
+        "start": 5497.269,
+        "end": 5497.91
+      },
+      {
+        "speaker": "TONY",
+        "text": "You don't know shit about your own people!",
+        "start": 5497.93,
+        "end": 5500.44
+      },
+      {
+        "speaker": "TONY",
+        "text": "What they eat, how they talk, how they live.",
+        "start": 5500.46,
+        "end": 5503.11
+      },
+      {
+        "speaker": "TONY",
+        "text": "You don't even know who Lil' Richard is!",
+        "start": 5503.13,
+        "end": 5504.88
+      },
+      {
+        "speaker": "DOC",
+        "text": "Oh so knowing who Little Richard is makes you blacker than me?",
+        "start": 5504.9,
+        "end": 5508.3
+      },
+      {
+        "speaker": "DOC",
+        "text": "Oh Tony, I wish you could hear yourself sometimes",
+        "start": 5508.6,
+        "end": 5511.08
+      },
+      {
+        "speaker": "DOC",
+        "text": "you wouldn't talk so damn much.",
+        "start": 5511.11,
+        "end": 5513.094
+      },
+      {
+        "speaker": "TONY",
+        "text": "Bullshit.",
+        "start": 5513.094,
+        "end": 5513.67
+      },
+      {
+        "speaker": "TONY",
+        "text": "I know exactly who I am.",
+        "start": 5513.75,
+        "end": 5516.17
+      },
+      {
+        "speaker": "TONY",
+        "text": "I'm the guy who's lived on the same neighborhood in the Bronx my entire life,",
+        "start": 5516.19,
+        "end": 5519.49
+      },
+      {
+        "speaker": "TONY",
+        "text": "with my mother, my father, my brother, and now my wife and kids.",
+        "start": 5519.51,
+        "end": 5522.12
+      },
+      {
+        "speaker": "TONY",
+        "text": "That's it, that's who I am.",
+        "start": 5522.14,
+        "end": 5524.35
+      },
+      {
+        "speaker": "TONY",
+        "text": "I'm the asshole who's gotta hustle every goddamn day to put food out on table.",
+        "start": 5524.38,
+        "end": 5527.92
+      },
+      {
+        "speaker": "TONY",
+        "text": "You? Mr. Big Shot? You live on top of a castle",
+        "start": 5527.95,
+        "end": 5531.71
+      },
+      {
+        "speaker": "TONY",
+        "text": "traveling around the world doing concerts for rich people...",
+        "start": 5531.73,
+        "end": 5534.35
+      },
+      {
+        "speaker": "TONY",
+        "text": "I live on the streets, you sit on a throne",
+        "start": 5534.38,
+        "end": 5537.16
+      },
+      {
+        "speaker": "TONY",
+        "text": "so yeah, my world is way more blacker than yours!",
+        "start": 5537.19,
+        "end": 5540.42
+      },
+      {
+        "speaker": "DOC",
+        "text": "Pull over.",
+        "start": 5541.07,
+        "end": 5543.05
+      },
+      {
+        "speaker": "TONY",
+        "text": "What?",
+        "start": 5543.14,
+        "end": 5543.84
+      },
+      {
+        "speaker": "DOC",
+        "text": "Pull over.",
+        "start": 5543.84,
+        "end": 5545.24
+      },
+      {
+        "speaker": "TONY",
+        "text": "I ain't pulling over!",
+        "start": 5545.26,
+        "end": 5546.967
+      },
+      {
+        "speaker": "DOC",
+        "text": "Stop the car Tony!",
+        "start": 5546.967,
+        "end": 5548.43
+      },
+      {
+        "speaker": "TONY",
+        "text": "What?",
+        "start": 5550.22,
+        "end": 5551.78
+      },
+      {
+        "speaker": "TONY",
+        "text": "What are you doing?!",
+        "start": 5551.91,
+        "end": 5554.26
+      },
+      {
+        "speaker": "TONY",
+        "text": "Doc, what the hell are you doing?",
+        "start": 5557.57,
+        "end": 5559.86
+      },
+      {
+        "speaker": "TONY",
+        "text": "Doc, get back in the car.",
+        "start": 5559.92,
+        "end": 5562.69
+      },
+      {
+        "speaker": "DOC",
+        "text": "Yes, I live in a castle! Tony. Alone!",
+        "start": 5562.71,
+        "end": 5566.18
+      },
+      {
+        "speaker": "DOC",
+        "text": "And rich white people pay me to play piano for",
+        "start": 5566.9,
+        "end": 5569.12
+      },
+      {
+        "speaker": "DOC",
+        "text": "them, because it makes them feel cultured.",
+        "start": 5569.15,
+        "end": 5571.38
+      },
+      {
+        "speaker": "DOC",
+        "text": "But as soon as I step off that stage",
+        "start": 5571.48,
+        "end": 5573.18
+      },
+      {
+        "speaker": "DOC",
+        "text": "I go right back to being just another nigger to them.",
+        "start": 5573.2,
+        "end": 5575.87
+      },
+      {
+        "speaker": "DOC",
+        "text": "Because that is their true culture.",
+        "start": 5576.33,
+        "end": 5579.09
+      },
+      {
+        "speaker": "DOC",
+        "text": "And I suffer that slight alone, because I'm not accepted by my own people,",
+        "start": 5579.12,
+        "end": 5582.54
+      },
+      {
+        "speaker": "DOC",
+        "text": "because I'm not like them either!",
+        "start": 5582.56,
+        "end": 5584.61
+      },
+      {
+        "speaker": "DOC",
+        "text": "So if I'm not black enough, and if I'm not white enough,",
+        "start": 5585.24,
+        "end": 5588.1
+      },
+      {
+        "speaker": "DOC",
+        "text": "and if I'm not man enough, then tell me Tony, what am I?!",
+        "start": 5588.12,
+        "end": 5591.73
+      },
+      {
+        "speaker": "DOC",
+        "text": "I need some sleep.",
+        "start": 5625.59,
+        "end": 5628.15
+      },
+      {
+        "speaker": "TONY",
+        "text": "A'right.",
+        "start": 5631.09,
+        "end": 5632.41
+      },
+      {
+        "speaker": "TONY",
+        "text": "I'll stop by the next place we see and I'll sneak you into my room.",
+        "start": 5633.19,
+        "end": 5636.61
+      },
+      {
+        "speaker": "DOC",
+        "text": "No. No. I refuse to stay in an establishment where I'm not welcome.",
+        "start": 5636.63,
+        "end": 5641.41
+      },
+      {
+        "speaker": "TONY",
+        "text": "Yeah. OK.",
+        "start": 5644.2,
+        "end": 5646.99
+      },
+      {
+        "speaker": "DOC",
+        "text": "Tony, do you have to smoke everywhere?",
+        "start": 5663.87,
+        "end": 5666.78
+      },
+      {
+        "speaker": "TONY",
+        "text": "I didn't know it would bother you.",
+        "start": 5668.41,
+        "end": 5670.67
+      },
+      {
+        "speaker": "TONY",
+        "text": "Should have told me.",
+        "start": 5670.7,
+        "end": 5672.84
+      },
+      {
+        "speaker": "TONY",
+        "text": "All you gotta do, is say the word Doc.",
+        "start": 5673.25,
+        "end": 5676.33
+      },
+      {
+        "speaker": "DOC",
+        "text": "You do realize you'd be home before that letter arrives?",
+        "start": 5688.51,
+        "end": 5691.95
+      },
+      {
+        "speaker": "TONY",
+        "text": "Yeah, I know.",
+        "start": 5692.2,
+        "end": 5693.77
+      },
+      {
+        "speaker": "TONY",
+        "text": "Just thought of bringing it with me. Save on the stamps.",
+        "start": 5693.8,
+        "end": 5697.42
+      },
+      {
+        "speaker": "DOC",
+        "text": "A'right, Tony. Give it here, I'll fix it.",
+        "start": 5697.52,
+        "end": 5701.81
+      },
+      {
+        "speaker": "TONY",
+        "text": "No offense, Doc, but I think I got the hang of it now.",
+        "start": 5702.45,
+        "end": 5707.1
+      },
+      {
+        "speaker": "DOC",
+        "text": "Dear Dolores. Sometimes you remind me of a house.",
+        "start": 5713.92,
+        "end": 5718.51
+      },
+      {
+        "speaker": "DOC",
+        "text": "A house with beautiful lights on it",
+        "start": 5721.51,
+        "end": 5724.68
+      },
+      {
+        "speaker": "DOC",
+        "text": "where everyone is happy inside.",
+        "start": 5724.71,
+        "end": 5727.55
+      },
+      {
+        "speaker": "DOC",
+        "text": "Yes, Tony! You got it.",
+        "start": 5732.28,
+        "end": 5736.16
+      },
+      {
+        "speaker": "TONY",
+        "text": "Thanks.",
+        "start": 5739.06,
+        "end": 5740.98
+      },
+      {
+        "speaker": "TONY",
+        "text": "Doc, thanks for helping me with the letters.",
+        "start": 5743.5,
+        "end": 5748.25
+      },
+      {
+        "speaker": "TONY",
+        "text": "You're really good at writing them.",
+        "start": 5748.39,
+        "end": 5751.479
+      },
+      {
+        "speaker": "DOC",
+        "text": "My pleasure Tony.",
+        "start": 5751.479,
+        "end": 5752.98
+      },
+      {
+        "speaker": "TONY",
+        "text": "You know, when you get home, maybe you should write one to your brother?",
+        "start": 5754.23,
+        "end": 5759.78
+      },
+      {
+        "speaker": "DOC",
+        "text": "He knows where I am if he ever wants to reconnect.",
+        "start": 5761.92,
+        "end": 5765.17
+      },
+      {
+        "speaker": "TONY",
+        "text": "If... I wouldn't wait.",
+        "start": 5765.5,
+        "end": 5768.85
+      },
+      {
+        "speaker": "TONY",
+        "text": "You know... the world's full of lonely people afraid to make the first move.",
+        "start": 5769.13,
+        "end": 5775.15
+      },
+      {
+        "speaker": "TONY",
+        "text": "Yeah, I'll finish this tomorrow.",
+        "start": 5782.27,
+        "end": 5785.11
+      },
+      {
+        "speaker": "TONY",
+        "text": "You know Doc, something's been eating at me this whole trip.",
+        "start": 5796.15,
+        "end": 5800.2
+      },
+      {
+        "speaker": "TONY",
+        "text": "That Tittsburgh was a major disappointment.",
+        "start": 5803.76,
+        "end": 5806.5
+      },
+      {
+        "speaker": "TONY",
+        "text": "I didn't notice any difference at all. Did you?",
+        "start": 5806.53,
+        "end": 5809.57
+      },
+      {
+        "speaker": "DOC",
+        "text": "Good night Tony.",
+        "start": 5809.59,
+        "end": 5811.62
+      }
+    ]
+  }
+]

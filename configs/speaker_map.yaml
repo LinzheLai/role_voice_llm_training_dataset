@@ -1,0 +1,18 @@
+speaker_map:
+  SPEAKER_00: "POLICE_C"  # 3/4 = 75.0%
+  SPEAKER_01: "DOC"       # 10/10 = 100.0%
+  SPEAKER_02: "DOC"       # 4/4 = 100.0%
+  SPEAKER_03: "DOC"       # 35/41 = 85.4%
+  SPEAKER_04: "TONY"      # 11/11 = 100.0%
+  SPEAKER_05: "POLICE_A"  # 4/7 = 57.1%
+  SPEAKER_06: "TONY"      # 18/23 = 78.3%
+  SPEAKER_07: "POLICE_A"  # 1/2 = 50.0%
+  SPEAKER_08: "POLICE_A"  # 9/15 = 60.0%
+  SPEAKER_09: "POLICE_C"  # 5/7 = 71.4%
+
+# Latest comparison against speaker_annotation_filled.csv:
+# total rows: 171
+# correct rows: 100
+# overall accuracy: 58.48%
+# assigned-cluster accuracy: 80.65%
+# review_required=false accuracy: 81.33%

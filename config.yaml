@@ -1,0 +1,45 @@
+movie:
+  title: "Green Book"
+  title_zh: "绿皮书"
+  source_url: ""
+  local_video_path: "data/raw/greenbook.mkv"  # 原文件来源：https://pan.quark.cn/s/f874dcddc0e3#/list/share/17609454cd754a3384c367b740a1671b
+  local_subtitle_path: "data/raw/greenbook.srt"  # 如果当前是 .ass 字幕，请先转换成 .srt，或把这里改成 data/raw/greenbook.ass
+  use_segment_start: 5075.0  # 对应 01:24:35  # 音频会比视频晚10s左右。  音频第一句话：5075， 视频第一句话：5065
+  use_segment_end: 5821.0    # 对应 01:37:01  # 视频最后一句话：1:36:41，向后多留10s避免尾句被截断
+
+audio:
+  sample_rate: 24000
+  mono: true
+  min_duration: 0.5
+  max_duration: 12.0
+
+mel:
+  num_mels: 100
+  hop_length: 480
+  n_fft: 1024
+  mel_frame_rate: 50.0
+
+dataset:
+  target_speakers:
+    - "TONY"
+    - "Doc"
+    - "Police_A"  # 瘦瘦高高惹事的caps
+    - "Police_B"  # 比较斯文的小白警官
+    - "Police_C"  # 矮胖的警长
+    - "Police_D"  # 州长
+  max_samples_to_export: 3
+
+auto_annotation:
+  source_audio_path: "data/raw/source_segment.wav"
+  subtitles_path: "data/processed/subtitles_raw.json"
+  diarization_output_path: "data/processed/diarization_segments.json"
+  auto_annotation_output_path: "data/processed/speaker_annotation_auto.csv"
+  final_annotation_output_path: "data/processed/speaker_annotation_auto_filled.csv"
+  speaker_map_path: "configs/speaker_map.yaml"
+  hf_token_env: "HF_TOKEN"
+  min_overlap_ratio: 0.5
+  confident_overlap_ratio: 0.7
+  subtitle_time_padding: 0.0
+  min_auto_label_duration: 0.0
+  mixed_speaker_ratio: 0.3
+  max_speakers: null  # null 表示不强制说话人数量，让 pyannote 自动估计
